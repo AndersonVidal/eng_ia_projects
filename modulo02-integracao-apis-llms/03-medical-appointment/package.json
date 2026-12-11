@@ -1,7 +1,7 @@
 {
-  "name": "prompt-chaining-article-generator",
+  "name": "03-medical-appointment",
   "version": "1.0.0",
-  "description": "Technical article generator using LangChain prompt chaining with reusable templates",
+  "description": "Medical appointment agent using LangGraph, structured outputs and OpenRouter",
   "type": "module",
   "main": "src/index.ts",
   "scripts": {
@@ -17,12 +17,12 @@
   },
   "keywords": [
     "langchain",
-    "prompt-chaining",
-    "article-generator",
+    "langgraph",
     "openrouter",
-    "ollama"
+    "structured-output",
+    "agent"
   ],
-  "author": "erickwendel",
+  "author": "Anderson Vidal",
   "license": "MIT",
   "dependencies": {
     "@langchain/core": "1.5.1",

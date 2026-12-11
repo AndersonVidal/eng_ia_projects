@@ -19,7 +19,7 @@ console.assert(process.env.OPENROUTER_API_KEY, 'OPENROUTER_API_KEY is not set in
 export const config: ModelConfig = {
   apiKey: process.env.OPENROUTER_API_KEY!,
   httpReferer: '',
-  xTitle: 'IA Devs - Prompt Chaining Article Generator',
+  xTitle: 'Medical Appointment Agent',
   models: [
     // 'qwen/qwen3-coder-next',
     // https://openrouter.ai/models?fmt=cards&max_price=0&order=throughput-high-to-low&supported_parameters=structured_outputs%2Cresponse_format

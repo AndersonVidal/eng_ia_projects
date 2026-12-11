@@ -26,20 +26,15 @@ Os projetos poderão abordar diferentes áreas da Engenharia de IA, incluindo:
 
 ## 📂 Organização do repositório
 
-Cada projeto será organizado em seu próprio diretório, contendo código-fonte, instruções de execução e documentação específica.
+Os projetos são agrupados por módulo da pós-graduação. Cada um tem seu próprio diretório com código-fonte, testes e README.
 
 ```text
 .
 ├── README.md
-├── projetos/
-│   ├── 01-nome-do-projeto/
-│   │   ├── README.md
-│   │   └── ...
-│   ├── 02-nome-do-projeto/
-│   │   ├── README.md
-│   │   └── ...
-│   └── ...
-└── recursos/
+└── modulo02-integracao-apis-llms/
+    ├── 01-smart-model-router-gateway/
+    ├── 02-langchain-intro/
+    └── 03-medical-appointment/
 ```
 
 Sempre que aplicável, a documentação individual apresentará:
@@ -53,11 +48,13 @@ Sempre que aplicável, a documentação individual apresentará:
 
 ## 🚀 Projetos
 
-Os projetos serão adicionados progressivamente, conforme o avanço das atividades práticas da pós-graduação.
+| Projeto | O que faz | Principais conceitos | Status |
+|---|---|---|---|
+| [01 · Smart Model Router Gateway](modulo02-integracao-apis-llms/01-smart-model-router-gateway) | API que roteia perguntas para LLMs por latência, preço ou throughput | OpenRouter, fallback de modelos, Fastify | ✅ Concluído |
+| [02 · Introdução ao LangGraph](modulo02-integracao-apis-llms/02-langchain-intro) | Grafo de estados que identifica um comando e roteia para o nó certo | LangGraph, StateGraph, arestas condicionais | ✅ Concluído |
+| [03 · Agente de Agendamento Médico](modulo02-integracao-apis-llms/03-medical-appointment) | Agente que agenda e cancela consultas a partir de linguagem natural | LangGraph, saída estruturada (Zod), extração de intenção | 🚧 Em andamento |
 
-| Projeto | Principais conceitos | Status |
-|---|---|---|
-| Em breve | — | Planejado |
+Novos projetos são adicionados conforme o avanço da pós-graduação.
 
 ## 🛠️ Tecnologias e ferramentas
 
