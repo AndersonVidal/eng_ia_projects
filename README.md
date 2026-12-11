@@ -60,7 +60,7 @@ Novos projetos são adicionados conforme o avanço da pós-graduação.
 
 As tecnologias utilizadas poderão variar conforme os requisitos de cada projeto, incluindo:
 
-- **Linguagens:** Python, JavaScript e TypeScript.
+- **Linguagens:** TypeScript (Node.js) nos projetos atuais; Python previsto para os módulos de ML.
 - **IA e Machine Learning:** bibliotecas e frameworks de desenvolvimento e integração de modelos.
 - **LLMs:** APIs de modelos de linguagem e ferramentas de orquestração.
 - **Dados:** bancos de dados relacionais, NoSQL e vetoriais.
@@ -83,7 +83,7 @@ Anhanguera — Em andamento
 
 ## 📄 Licença
 
-A definir.
+Distribuído sob a licença [MIT](LICENSE).
 
 ---
 
