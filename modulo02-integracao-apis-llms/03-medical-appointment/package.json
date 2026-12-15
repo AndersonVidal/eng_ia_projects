@@ -20,7 +20,9 @@
     "langgraph",
     "openrouter",
     "structured-output",
-    "agent"
+    "article-generator",
+    "agent",
+    "ollama"
   ],
   "author": "Anderson Vidal",
   "license": "MIT",

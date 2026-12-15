@@ -2,11 +2,11 @@ import { z } from 'zod';
 
 export const IntentSchema = z.object({
   intent: z.enum(['schedule', 'cancel', 'unknown']).describe('The user intent'),
-  professionalId: z.number().optional().describe('ID of the medical professional'),
-  professionalName: z.string().optional().describe('Name of the medical professional'),
-  datetime: z.string().optional().describe('Appointment date and time in ISO format'),
-  patientName: z.string().optional().describe('Patient name extracted from question'),
-  reason: z.string().optional().describe('Reason for appointment (for scheduling)'),
+  professionalId: z.number().nullable().describe('ID of the medical professional'),
+  professionalName: z.string().nullable().describe('Name of the medical professional'),
+  datetime: z.string().nullable().describe('Appointment date and time in ISO format'),
+  patientName: z.string().nullable().describe('Patient name extracted from question'),
+  reason: z.string().nullable().describe('Reason for appointment (for scheduling)'),
 });
 
 export type IntentData = z.infer<typeof IntentSchema>;

@@ -21,19 +21,19 @@ const AppointmentStateAnnotation = z.object({
     z.custom<BaseMessage[]>(),
     MessagesZodMeta),
 
-  patientName: z.string().optional(),
+  patientName: z.string().nullable(),
 
-  intent: z.enum(['schedule', 'cancel', 'unknown']).optional(),
-  professionalId: z.number().optional(),
-  professionalName: z.string().optional(),
-  datetime: z.string().optional(),
-  reason: z.string().optional(),
+  intent: z.enum(['schedule', 'cancel', 'unknown']).nullable(),
+  professionalId: z.number().nullable(),
+  professionalName: z.string().nullable(),
+  datetime: z.string().nullable(),
+  reason: z.string().nullable(),
 
-  actionSuccess: z.boolean().optional(),
-  actionError: z.string().optional(),
-  appointmentData: z.any().optional(),
+  actionSuccess: z.boolean().nullable(),
+  actionError: z.string().nullable(),
+  appointmentData: z.any().nullable(),
 
-  error: z.string().optional(),
+  error: z.string().nullable(),
 });
 
 export type GraphState = z.infer<typeof AppointmentStateAnnotation>;
@@ -46,8 +46,8 @@ export function buildAppointmentGraph(llmClient: OpenRouterService, appointmentS
     stateSchema: AppointmentStateAnnotation,
   })
     .addNode('identifyIntent', createIdentifyIntentNode(llmClient))
-    .addNode('schedule', createSchedulerNode())
-    .addNode('cancel', createCancellerNode())
+    .addNode('schedule', createSchedulerNode(appointmentService))
+    .addNode('cancel', createCancellerNode(appointmentService))
     .addNode('message', createMessageGeneratorNode())
 
     // Flow

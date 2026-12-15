@@ -21,9 +21,7 @@ export const config: ModelConfig = {
   httpReferer: '',
   xTitle: 'Medical Appointment Agent',
   models: [
-    // 'qwen/qwen3-coder-next',
-    // https://openrouter.ai/models?fmt=cards&max_price=0&order=throughput-high-to-low&supported_parameters=structured_outputs%2Cresponse_format
-    'upstage/solar-pro-3:free',
+    'meta/muse-ember-1.1:free'
   ],
   provider: {
     sort: {
