@@ -36,8 +36,8 @@ export class OpenRouterService {
   }
 
   async generateStructured<T>(
-    systemPrompt: string,
     userPrompt: string,
+    systemPrompt: string,
     schema: z.ZodSchema<T>,
   ) {
     try {
